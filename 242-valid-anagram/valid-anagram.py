@@ -17,8 +17,7 @@ class Solution:
      
         for i in range(len(s)):
                 ch=s[i]
-                if ch not in map:
-                    return False
+               
                 if ch not in map1:
                     return False
                 if map[ch]!=map1[ch]:
